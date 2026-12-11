@@ -100,5 +100,5 @@ En las 5 piezas con más diferencia, lo pagado fue unos **$9,2 millones** menor 
 
 ## Autor
 
-[Tu nombre] · Profesional en Negocios Internacionales con experiencia en compras e inventarios, en transición a analista de datos.
-[Enlace a tu LinkedIn]
+[Sergio Alejandro Baquero Rojas] · Profesional en Negocios Internacionales con experiencia en compras e inventarios, en transición a analista de datos.
+[https://www.linkedin.com/in/sergiobaquerorojas/]
